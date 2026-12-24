@@ -19,18 +19,18 @@ Just like Rock, Paper, Scissors, each choice defeats one other choice and loses 
 | **Water (1)** | Lose | Draw | Win |
 | **Gun (2)** | Win | Lose | Draw |
 
-## 🚀 Features
+## Features
 
 * **Interactive CLI:** Friendly welcome and farewell messages powered by a custom Python decorator (`@greet`).
 * **Input Validation:** Ensures you only enter a valid choice (`snake`, `water`, or `gun`), ignoring extra spaces and capitalization.
 * **Matrix-based Logic:** Clean and efficient 2D list lookup to determine the winner.
 * **Zero Dependencies:** Uses only Python's built-in `random` module.
 
-## 📋 Prerequisites
+## Prerequisites
 
 * **Python 3.x** installed on your system.
 
-## 💻 How to Run
+## How to Run
 
 1. Clone or download this repository to your local machine.
 2. Open your terminal or command prompt and navigate to the project directory.
